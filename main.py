@@ -1,3 +1,4 @@
+import utils.session
 from states.state_machine import Game
 from states.menu_state import MenuState
 from states.play2p_state import Play2PState
